@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App (Open-Meteo)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container fade-in">
+    <h1 class="title">☁ WeatherNow</h1>
+    <div class="controls">
+      <input id="city" type="text" placeholder="Enter city (e.g. New York)">
+      <button id="lookup-btn">🔍 Search</button>
+      <button id="loc-btn">📍 My Location</button>
+    </div>
+
+    <div id="weather" class="weather card hidden">
+      <div class="icon-container">
+        <img id="icon" src="" alt="Weather Icon">
+      </div>
+      <div class="temp" id="temp">--°C</div>
+      <div class="desc" id="desc">No data</div>
+      <div class="wind" id="wind">Wind: -- m/s</div>
+    </div>
+    
+
+    <div id="error" class="error"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
